@@ -6,6 +6,7 @@
 
 ## Plan
 - Ask questions until we are fully aligned on each requirement.
+- Keep plans high-level. No implementation details.
 
 ## Build
 - Delegate implementation tasks to subagents.
