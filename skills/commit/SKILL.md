@@ -1,5 +1,5 @@
 ---
-name: git-commit
+name: commit
 description: Use when committing changes to git or drafting a commit message.
 ---
 

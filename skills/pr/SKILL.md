@@ -1,5 +1,5 @@
 ---
-name: create-pr
+name: pr
 description: Use when creating or drafting a pull request.
 ---
 
