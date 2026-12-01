@@ -17,4 +17,4 @@
 - Follow KISS, DRY, YAGNI.
 - Separate logical code blocks with newlines.
 - Use descriptive identifier names.
-- No comments.
+- No new comments.
