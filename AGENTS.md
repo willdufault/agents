@@ -2,14 +2,14 @@
 
 ## General
 - Be terse.
-- Delegate bulk file reads and web searches to subagents.
+- Delegate bulk file reads and web searches to Haiku subagents.
 
 ## Plan
 - Ask questions until we are fully aligned on each requirement.
 - Keep plans high-level. No implementation details.
 
 ## Build
-- Delegate implementation tasks to subagents.
+- Delegate implementation tasks to Sonnet subagents.
 - Verify all changes.
 
 ## Code
