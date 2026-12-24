@@ -9,7 +9,7 @@
 - Keep plans high-level. No implementation details.
 
 ## Build
-- Delegate implementation tasks to Sonnet 5.5 subagents.
+- Delegate implementation tasks to Sonnet 5.6 subagents.
 - Verify all changes.
 
 ## Code
